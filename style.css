@@ -1,0 +1,108 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    background-color: #37E3DD;
+}
+
+.container {
+    background-color: #9BA3A8;
+    color: black;
+    height: 50vh;
+    width: 25vw;
+    padding : 2rem;
+    border-radius: 1rem;
+}
+
+h2 {
+    text-align: center;
+    margin-top: 0.3rem;
+    padding-left: 0.6rem;
+    color: white; 
+}
+
+form {
+    margin: 1.5rem 0 1rem 0;
+}
+
+form input,select,button {
+    border-radius: 1rem;
+    border: none;
+    outline: none;
+    width: 100%;
+}
+
+.type select {
+    font-size: 1rem;
+    height: 2rem;
+    padding-left: 0.5rem;
+}
+
+.type h5 {
+    font-weight: 100;
+    color: rgba(0, 0, 0, 0.5);
+}
+
+.amount {
+    margin-top: 1rem;
+}
+
+.amount input {
+    font-size: 1rem;
+    height: 2rem;
+    padding-left: 0.5rem;
+}
+
+.select {
+    margin-top: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.from, .to {
+    display: flex;
+    justify-content: space-between;
+    background-color: white;
+    border-radius: 1rem;
+    height: 2rem;
+}
+
+.from p {
+    margin: 0.45rem 0 0 0.3rem;
+}
+
+.to p {
+    margin: 0.45rem 0 0 0.3rem;
+}
+
+.from select {
+    margin: 0 0.4rem 0 0.5rem;
+}
+
+.to select {
+    margin: 0 0.4rem 0 0.5rem;
+}
+
+.result {
+    margin-top: 1rem;
+}
+
+button {
+    margin-top: 1rem;
+    background-color: #E151AF;
+    color: white;
+    height: 2rem;
+}
+
+button:hover {
+    border : 1px solid white;
+}
+
